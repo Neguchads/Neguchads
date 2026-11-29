@@ -17,3 +17,8 @@ Evidence: [PR #9](https://github.com/Neguchads/Neguchads/pull/9), [Profile cards
 See [handoff](HANDOFF.md).
 
 PR #11 prepares the coordinated canonical source-key migration and cosmic publication; merged, followed by successful publication and Pages deployment. Maintenance repin requires fresh validation.
+
+## Shared project intelligence
+
+- [x] Stage public navigation pilot linking canonical quality and launcher sources.
+- [ ] Review NAVI Core #41 and CHAD #8/#9, then integrate approved snapshots via existing Homepage/Graphify publisher and verify visual/hosted output.

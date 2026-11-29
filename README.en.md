@@ -52,6 +52,8 @@ Our Discord is a meeting place for players, developers, mod creators and contrib
 
 Mod and translation creators are welcome to discuss compatibility, attribution and permissions. We respect creators' decisions and project-specific terms; please do not share commercial ROMs, proprietary BIOS files or unauthorized third-party content. For reproducible bugs, use the relevant repository's Issues.
 
+**[Project intelligence and distribution](docs/PROJECT_INTELLIGENCE.md)** — quality, review and RecompLauncher integration sources.
+
 ## NAVI-OS / Command Center
 
 A public control surface for an independent engineering ecosystem. NAVI-OS is the umbrella identity; the executable engineering foundation lives in NAVI Core. This is a development preview, not an operating-system distribution or a production certification.

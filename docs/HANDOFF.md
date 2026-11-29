@@ -27,3 +27,7 @@ Repin Graphify #10 (non-loopback auth and blocking medium/high Bandit), Abyss #7
 
 ## Pages metadata race follow-up
 Run 45619875941 published the updated snapshot, but deploy-pages listed one artifact even after the REST metadata gate found the correct named Pages artifact. Move Pages packaging into the successful build job, before the separate repository publish job. Pass the exact build-produced name through job outputs, retain the visibility gate and hosted SHA verification. This avoids immediate post-upload deployment lookup; verify a new main run before claiming resolution. Do not bypass the clean-checkout or deployment integrity gates.
+
+## Shared project intelligence navigation pilot
+
+Added bilingual README links and PROJECT_INTELLIGENCE.md on development, pointing to reviewed public source paths and tracking issues. No new metrics, badges, assets, publication workflow or source pins. Existing open PRs preserved. Verify CI and both languages before owner-approved promotion. Next: adopt reviewed NAVI/CHAD snapshot contracts through existing publisher; rollback by reverting this navigation change.

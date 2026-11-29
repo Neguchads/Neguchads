@@ -54,6 +54,8 @@ Nosso Discord é o ponto de encontro para jogadores, desenvolvedores, autores de
 
 Autores de mods e traduções são bem-vindos para discutir compatibilidade, créditos e permissões. Respeitamos as decisões dos criadores e os termos de cada projeto; não compartilhe ROMs comerciais, BIOS proprietárias ou conteúdo de terceiros sem autorização. Para bugs reproduzíveis, utilize as Issues do respectivo repositório.
 
+**[Inteligência de projetos e distribuição](docs/PROJECT_INTELLIGENCE.md)** — fontes de qualidade, revisão e integração com RecompLauncher.
+
 ## NAVI-OS / Command Center
 
 Interface pública de um ecossistema independente de engenharia. NAVI-OS é a identidade integradora; a base executável de engenharia está no NAVI Core. Esta é uma prévia de desenvolvimento, não uma distribuição de sistema operacional ou certificação de produção.
