@@ -22,3 +22,8 @@ PR #11 prepares the coordinated canonical source-key migration and cosmic public
 
 - [x] Stage public navigation pilot linking canonical quality and launcher sources.
 - [ ] Review NAVI Core #41 and CHAD #8/#9, then integrate approved snapshots via existing Homepage/Graphify publisher and verify visual/hosted output.
+
+## Technology registry and visual stack
+
+- [x] Extend bilingual stack artwork and text with existing foundations, candidate engineering standards, launcher integration and Generative UI research.
+- [ ] Review native CI and rendered SVGs before promotion; review actual upstream adoption before changing candidate labels.

@@ -51,6 +51,31 @@ class CommandCenterTests(unittest.TestCase):
                 text = " ".join(root.itertext())
                 for name in ("NAVI CORE", "NEF", "AGENT INTERFACE", "NAVI GRAPHIFY", "HOMEPAGE", "NAVI ABYSS"):
                     self.assertIn(name, text)
+    def test_technology_registry(self):
+        ns = "{http://www.w3.org/2000/svg}"
+        terms = ("JSON Schema", "RecompLauncher SDK", "A2UI", "JSON Render", "AG-UI",
+                 "React Flow", "ECharts", "Monaco Editor", "Feature Assurance")
+        for locale, readme in (("en", "README.md"), ("pt-BR", "README.pt-BR.md")):
+            body = (ROOT / readme).read_text(encoding="utf-8")
+            self.assertIn("docs/TECHNOLOGY_REGISTRY.md", body)
+            for theme in ("", ".light"):
+                svg = ET.parse(ROOT / "assets" / f"stack.{locale}{theme}.svg").getroot()
+                self.assertEqual(svg.tag, ns + "svg")
+                self.assertTrue(svg.find(ns + "title").text)
+                content = " ".join(svg.itertext())
+                for term in terms:
+                    self.assertIn(term, content)
+                    self.assertIn(term, body)
+                self.assertIn("research candidates" if locale == "en" else "candidatos em pesquisa", content)
+                width, height = map(float, svg.get("viewBox").split()[2:])
+                for element in svg.iter():
+                    self.assertNotIn(element.tag.rsplit("}", 1)[-1], ("script", "foreignObject", "image", "a"))
+                    self.assertFalse(any(key.lower().startswith("on") or key.endswith("href") for key in element.attrib))
+                    if element.tag == ns + "rect":
+                        self.assertLessEqual(float(element.get("x", 0)) + float(element.get("width", 0)), width)
+                        self.assertLessEqual(float(element.get("y", 0)) + float(element.get("height", 0)), height)
+        self.assertTrue((ROOT / "docs/TECHNOLOGY_REGISTRY.md").is_file())
+
     def test_reference_docs(self):
         for name in ("ARCHITECTURE.md", "ROADMAP.md", "HANDOFF.md"):
             self.assertTrue((ROOT / "docs" / name).is_file())

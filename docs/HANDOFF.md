@@ -33,3 +33,7 @@ Run 45619875941 published the updated snapshot, but deploy-pages listed one arti
 Added bilingual README links and PROJECT_INTELLIGENCE.md on development, pointing to reviewed public source paths and tracking issues. No new metrics, badges, assets, publication workflow or source pins. Existing open PRs preserved. Verify CI and both languages before owner-approved promotion. Next: adopt reviewed NAVI/CHAD snapshot contracts through existing publisher; rollback by reverting this navigation change.
 
 Profile pilot CI at 958679b: both native and NAVI gates failed on the same pre-existing layout mismatch (19/20 tests passed). Main and candidate have identical featured-card section: five engineering cards and three game cards in Gaming community, while the canonical showcase also includes CCOD. Updated the regression to verify the canonical engineering subset and exact game card list in the community for both languages, preserve catalog/assets and check new navigation link. Latest revision requires fresh CI; no change to publication.
+
+## Technology profile update
+
+Prior head edfa47cbd633b44e7d3b4d466d3742729500d4f9 passed both observed checks. Extended four theme/locale stack SVGs, bilingual README sections and TECHNOLOGY_REGISTRY.md; preserved prior stack, project cards, catalog, publisher and pins. Candidate frameworks are clearly labeled, not installed. Added static artwork and navigation regressions. Latest CI and visual review required; rollback by reverting the technology update. No deployment or settings changes.
