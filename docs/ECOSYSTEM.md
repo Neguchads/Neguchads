@@ -33,3 +33,7 @@ Membership and integration edges are curated public metadata, not extracted depe
 - Remaining work includes real single-host acceptance, security/license/recovery gates, production rollout approval and visual/accessibility acceptance across browsers. Nexus evaluation remains independent.
 
 Historical initial renderer source: [pinned commit](https://github.com/Neguchads/navi-githomepage/tree/a8e231893eeee43d1376e03f53f5d3505d4618e8/docs/explore).
+
+## Project intelligence and distribution
+
+See [public navigation pilot](PROJECT_INTELLIGENCE.md). CHAD supplies governance, feature/review and distribution standards; NAVI Core #40/#41 tracks normalized views; the existing Graphify/Homepage/Pages pipeline remains authoritative for publication. No competing writer or private export.

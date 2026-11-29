@@ -54,6 +54,8 @@ Nosso Discord é o ponto de encontro para jogadores, desenvolvedores, autores de
 
 Autores de mods e traduções são bem-vindos para discutir compatibilidade, créditos e permissões. Respeitamos as decisões dos criadores e os termos de cada projeto; não compartilhe ROMs comerciais, BIOS proprietárias ou conteúdo de terceiros sem autorização. Para bugs reproduzíveis, utilize as Issues do respectivo repositório.
 
+**[Inteligência de projetos e distribuição](docs/PROJECT_INTELLIGENCE.md)** — fontes de qualidade, revisão e integração com RecompLauncher.
+
 ## NAVI-OS / Command Center
 
 Interface pública de um ecossistema independente de engenharia. NAVI-OS é a identidade integradora; a base executável de engenharia está no NAVI Core. Esta é uma prévia de desenvolvimento, não uma distribuição de sistema operacional ou certificação de produção.
@@ -157,6 +159,23 @@ Interface pública de um ecossistema independente de engenharia. NAVI-OS é a id
 | Qualidade e entrega | Git · GitHub Actions · CodeQL · Playwright · Vitest · Hypothesis |
 
 </details>
+
+**Foco de engenharia:** recompilação nativa, engenharia assistida por IA, entrega reproduzível e visualização interativa orientada a schemas. A stack existente foi preservada; os novos grupos distinguem bases existentes, integrações candidatas e linhas de pesquisa.
+
+| Área | Tecnologias e métodos | Adoção |
+| :--- | :--- | :--- |
+| Visualização interativa | HTML5 · CSS · SVG · Canvas 2D · JSON Schema · Graphify · exportação HTML offline | Bases existentes; protótipo NAVI em revisão |
+| Governança de engenharia | CHAD CSR · Feature Assurance · Engineering Review · GitHub Actions · Dependabot | Implementação CHAD e padrões candidatos; adoção em revisão |
+| Arquitetura e conhecimento | ADR · C4 Model · AGENTS.md · Diátaxis · Keep a Changelog | Práticas de agentes e schemas existentes; documentação ampliada candidata |
+| Distribuição de jogos | RecompLauncher SDK · inputs nomeados · paridade de configurações · procedência de releases · SHA-256 | Integração CDOS; migração CSOTN e pesquisa CCOD registradas |
+| Generative UI | A2UI · JSON Render · AG-UI · CopilotKit · Vercel AI SDK · MCP | Candidatos em pesquisa; sem afirmar implantação de UI gerada por IA |
+| Design e interação | React · TypeScript · Tailwind CSS · shadcn/ui · Lucide · Zustand · dnd kit · React Grid Layout · Motion · Zod | React/TypeScript na stack existente; demais bibliotecas em avaliação |
+| Grafos e edição | Mermaid · React Flow · Apache ECharts · D3.js · Cytoscape.js · Monaco Editor | Candidatos para análise de impacto, diffs e grafos |
+
+[Registro de tecnologias e fontes](docs/TECHNOLOGY_REGISTRY.md) · [Inteligência de projetos e distribuição](docs/PROJECT_INTELLIGENCE.md)
+
+Candidatos de pesquisa não são dependências instaladas nem afirmações de produção. Os runtimes nativos dos jogos permanecem independentes da UI web.
+
 
 ## GitHub Analytics
 
