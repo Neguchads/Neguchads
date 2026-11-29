@@ -31,3 +31,5 @@ Run 45619875941 published the updated snapshot, but deploy-pages listed one arti
 ## Shared project intelligence navigation pilot
 
 Added bilingual README links and PROJECT_INTELLIGENCE.md on development, pointing to reviewed public source paths and tracking issues. No new metrics, badges, assets, publication workflow or source pins. Existing open PRs preserved. Verify CI and both languages before owner-approved promotion. Next: adopt reviewed NAVI/CHAD snapshot contracts through existing publisher; rollback by reverting this navigation change.
+
+Profile pilot CI at 958679b: both native and NAVI gates failed on the same pre-existing layout mismatch (19/20 tests passed). Main and candidate have identical featured-card section: five engineering cards and three game cards in Gaming community, while the canonical showcase also includes CCOD. Updated the regression to verify the canonical engineering subset and exact game card list in the community for both languages, preserve catalog/assets and check new navigation link. Latest revision requires fresh CI; no change to publication.

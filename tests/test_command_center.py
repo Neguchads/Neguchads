@@ -21,12 +21,18 @@ class CommandCenterTests(unittest.TestCase):
     def test_engineering_first_showcase(self):
         from scripts.showcase import load
         expected = list(load())
-        for name, heading in (("README.md", "## Featured projects"), ("README.pt-BR.md", "## Projetos em destaque")):
+        game_cards = ["cdos-nintendods-recomp", "ccod-xbox-recomp", "csotn-saturn-recomp"]
+        engineering = [slug for slug in expected if slug not in game_cards]
+        for name, heading, community_heading in (("README.md", "## Featured projects", "## Gaming community"), ("README.pt-BR.md", "## Projetos em destaque", "## Comunidade de jogos")):
             body = (ROOT / name).read_text(encoding="utf-8")
             showcase = body.split(heading, 1)[1].split("<details>", 1)[0]
-            self.assertEqual(re.findall(r'assets/projects/([a-z0-9-]+)\.svg', showcase), expected)
+            self.assertEqual(re.findall(r'assets/projects/([a-z0-9-]+)\.svg', showcase), engineering)
+            community = body.split(community_heading, 1)[1].split('## NAVI-OS / Command Center', 1)[0]
+            self.assertEqual(re.findall(r'assets/projects/([a-z0-9-]+)\.svg', community), game_cards)
+            self.assertTrue(set(expected) <= set(engineering + game_cards))
+            self.assertIn('docs/PROJECT_INTELLIGENCE.md', body)
             self.assertIn("fork", showcase)
-            for slug in expected:
+            for slug in sorted(set(expected + game_cards)):
                 ET.parse(ROOT / "assets" / "projects" / (slug + ".svg"))
             self.assertIn("cdos-nintendods-recomp", body.split("<details>", 1)[1])
             self.assertIn("csotn-saturn-recomp", body.split("<details>", 1)[1])
