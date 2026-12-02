@@ -2,20 +2,20 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "1173274f110080dba88998e0a241a50e7aee7081"
+    "Neguchads": "5a9829db866b684b979ce649a3a1799ba8232efe"
   },
   "totals": {
-    "public_repositories": 211,
+    "public_repositories": 212,
     "active_originals": 12,
-    "stars": 76,
+    "stars": 77,
     "forks": 5,
-    "open_items": 88,
-    "followers": 13
+    "open_items": 83,
+    "followers": 11
   },
   "languages": {
     "Python": 6,
@@ -58,6 +58,15 @@
       "forks": 5,
       "open_items": 88,
       "followers": 13
+    },
+    {
+      "date": "2026-12-02",
+      "public_repositories": 212,
+      "active_originals": 12,
+      "stars": 77,
+      "forks": 5,
+      "open_items": 83,
+      "followers": 11
     }
   ],
   "sectors": [
@@ -85,11 +94,11 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 42,
+          "stars": 43,
           "forks": 2,
-          "open_items": 20,
+          "open_items": 15,
           "language": "Python",
-          "pushed_at": "2026-11-30T12:20:28Z",
+          "pushed_at": "2026-12-02T01:35:04Z",
           "fork": false,
           "archived": false,
           "title": "Dawn of Sorrow"
@@ -98,9 +107,9 @@
           "slug": "ccod-xbox-recomp",
           "stars": 27,
           "forks": 2,
-          "open_items": 9,
+          "open_items": 6,
           "language": "C++",
-          "pushed_at": "2026-11-30T04:33:07Z",
+          "pushed_at": "2026-12-02T01:46:41Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -133,9 +142,9 @@
           "slug": "ScriptForge",
           "stars": 0,
           "forks": 0,
-          "open_items": 10,
+          "open_items": 11,
           "language": "TypeScript",
-          "pushed_at": "2026-11-28T10:00:07Z",
+          "pushed_at": "2026-11-30T23:45:58Z",
           "fork": false,
           "archived": false,
           "title": "ScriptForge"
@@ -238,7 +247,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-11-29T20:34:17Z",
+          "pushed_at": "2026-11-30T22:41:14Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -248,9 +257,9 @@
           "title": "NAVI Engineering Core",
           "stars": 0,
           "forks": 0,
-          "open_items": 9,
+          "open_items": 11,
           "language": "Python",
-          "pushed_at": "2026-11-29T15:57:35Z",
+          "pushed_at": "2026-12-01T11:49:40Z",
           "fork": false,
           "archived": false
         },
@@ -316,7 +325,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "1173274f110080dba88998e0a241a50e7aee7081",
+      "commit": "5a9829db866b684b979ce649a3a1799ba8232efe",
       "nodes": 218,
       "edges": 357,
       "communities": 12,
