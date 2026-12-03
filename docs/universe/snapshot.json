@@ -2,19 +2,19 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "5a9829db866b684b979ce649a3a1799ba8232efe"
+    "Neguchads": "edc5177a46ba8aa165430d9447939624c98ee87e"
   },
   "totals": {
-    "public_repositories": 212,
+    "public_repositories": 213,
     "active_originals": 12,
-    "stars": 77,
-    "forks": 5,
-    "open_items": 83,
+    "stars": 78,
+    "forks": 6,
+    "open_items": 81,
     "followers": 11
   },
   "languages": {
@@ -67,6 +67,15 @@
       "forks": 5,
       "open_items": 83,
       "followers": 11
+    },
+    {
+      "date": "2026-12-03",
+      "public_repositories": 213,
+      "active_originals": 12,
+      "stars": 78,
+      "forks": 6,
+      "open_items": 81,
+      "followers": 11
     }
   ],
   "sectors": [
@@ -87,18 +96,18 @@
           "forks": 0,
           "open_items": 4,
           "language": "Python",
-          "pushed_at": "2026-11-29T15:55:49Z",
+          "pushed_at": "2026-12-02T18:29:13Z",
           "fork": false,
           "archived": false,
           "title": "Chad Standard Recomp"
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 43,
-          "forks": 2,
-          "open_items": 15,
+          "stars": 44,
+          "forks": 3,
+          "open_items": 13,
           "language": "Python",
-          "pushed_at": "2026-12-02T01:35:04Z",
+          "pushed_at": "2026-12-02T23:18:47Z",
           "fork": false,
           "archived": false,
           "title": "Dawn of Sorrow"
@@ -109,7 +118,7 @@
           "forks": 2,
           "open_items": 6,
           "language": "C++",
-          "pushed_at": "2026-12-02T01:46:41Z",
+          "pushed_at": "2026-12-02T22:53:31Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -120,7 +129,7 @@
           "forks": 1,
           "open_items": 4,
           "language": "C++",
-          "pushed_at": "2026-11-30T09:37:40Z",
+          "pushed_at": "2026-12-02T18:29:59Z",
           "fork": false,
           "archived": false,
           "title": "Symphony of the Night"
@@ -144,7 +153,7 @@
           "forks": 0,
           "open_items": 11,
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T23:45:58Z",
+          "pushed_at": "2026-12-02T18:31:11Z",
           "fork": false,
           "archived": false,
           "title": "ScriptForge"
@@ -155,7 +164,7 @@
           "forks": 0,
           "open_items": 4,
           "language": "Python",
-          "pushed_at": "2026-11-30T12:20:04Z",
+          "pushed_at": "2026-12-02T18:30:06Z",
           "fork": false,
           "archived": false,
           "title": "PoseClone / ComfyUI"
@@ -179,7 +188,7 @@
           "forks": 0,
           "open_items": 10,
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T08:47:09Z",
+          "pushed_at": "2026-12-02T18:31:09Z",
           "fork": false,
           "archived": false,
           "title": "Starlight BI"
@@ -190,7 +199,7 @@
           "forks": 0,
           "open_items": 11,
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T18:47:28Z",
+          "pushed_at": "2026-12-02T18:31:02Z",
           "fork": false,
           "archived": false,
           "title": "Favorite Manager"
@@ -214,7 +223,7 @@
           "forks": 0,
           "open_items": 1,
           "language": null,
-          "pushed_at": "2026-11-30T12:19:52Z",
+          "pushed_at": "2026-12-02T18:31:58Z",
           "fork": false,
           "archived": false,
           "title": "Spec-to-Proof"
@@ -225,7 +234,7 @@
           "forks": 0,
           "open_items": 4,
           "language": "Python",
-          "pushed_at": "2026-11-30T21:09:24Z",
+          "pushed_at": "2026-12-02T18:30:11Z",
           "fork": false,
           "archived": false,
           "title": "Codex Universal Config"
@@ -247,7 +256,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-11-30T22:41:14Z",
+          "pushed_at": "2026-12-02T18:29:03Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -259,7 +268,7 @@
           "forks": 0,
           "open_items": 11,
           "language": "Python",
-          "pushed_at": "2026-12-01T11:49:40Z",
+          "pushed_at": "2026-12-02T18:29:11Z",
           "fork": false,
           "archived": false
         },
@@ -325,7 +334,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "5a9829db866b684b979ce649a3a1799ba8232efe",
+      "commit": "edc5177a46ba8aa165430d9447939624c98ee87e",
       "nodes": 218,
       "edges": 357,
       "communities": 12,
