@@ -2,19 +2,19 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "e2afb8077935039c4b3ed32a2b4e879546263e31"
+    "Neguchads": "5da61a1684eedd27b158393c7ae743e10bb2c042"
   },
   "totals": {
-    "public_repositories": 214,
+    "public_repositories": 215,
     "active_originals": 12,
     "stars": 80,
     "forks": 6,
-    "open_items": 82,
+    "open_items": 86,
     "followers": 10
   },
   "languages": {
@@ -85,6 +85,15 @@
       "forks": 6,
       "open_items": 82,
       "followers": 10
+    },
+    {
+      "date": "2026-12-05",
+      "public_repositories": 215,
+      "active_originals": 12,
+      "stars": 80,
+      "forks": 6,
+      "open_items": 86,
+      "followers": 10
     }
   ],
   "sectors": [
@@ -114,9 +123,9 @@
           "slug": "cdos-nintendods-recomp",
           "stars": 46,
           "forks": 3,
-          "open_items": 14,
+          "open_items": 16,
           "language": "Python",
-          "pushed_at": "2026-12-02T23:18:47Z",
+          "pushed_at": "2026-12-05T16:15:18Z",
           "fork": false,
           "archived": false,
           "title": "Dawn of Sorrow"
@@ -125,9 +134,9 @@
           "slug": "ccod-xbox-recomp",
           "stars": 27,
           "forks": 2,
-          "open_items": 6,
+          "open_items": 8,
           "language": "C++",
-          "pushed_at": "2026-12-03T22:13:35Z",
+          "pushed_at": "2026-12-05T17:30:01Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -265,7 +274,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-03T11:42:47Z",
+          "pushed_at": "2026-12-04T18:05:17Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -343,7 +352,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "e2afb8077935039c4b3ed32a2b4e879546263e31",
+      "commit": "5da61a1684eedd27b158393c7ae743e10bb2c042",
       "nodes": 218,
       "edges": 357,
       "communities": 12,
