@@ -2,19 +2,19 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "2f1b248ab975935bb9a52a757cc447cdca23e91b"
+    "Neguchads": "a7b37cb6273e00e49c39a17d8e1637e9cc349fdd"
   },
   "totals": {
     "public_repositories": 215,
     "active_originals": 12,
     "stars": 81,
     "forks": 6,
-    "open_items": 82,
+    "open_items": 83,
     "followers": 10
   },
   "languages": {
@@ -103,6 +103,15 @@
       "forks": 6,
       "open_items": 82,
       "followers": 10
+    },
+    {
+      "date": "2026-12-07",
+      "public_repositories": 215,
+      "active_originals": 12,
+      "stars": 81,
+      "forks": 6,
+      "open_items": 83,
+      "followers": 10
     }
   ],
   "sectors": [
@@ -143,9 +152,9 @@
           "slug": "ccod-xbox-recomp",
           "stars": 27,
           "forks": 2,
-          "open_items": 4,
+          "open_items": 5,
           "language": "C++",
-          "pushed_at": "2026-12-05T21:23:27Z",
+          "pushed_at": "2026-12-07T22:23:46Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -215,7 +224,7 @@
           "forks": 0,
           "open_items": 10,
           "language": "TypeScript",
-          "pushed_at": "2026-12-02T18:31:09Z",
+          "pushed_at": "2026-12-07T09:04:46Z",
           "fork": false,
           "archived": false,
           "title": "Starlight BI"
@@ -283,7 +292,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-05T18:06:28Z",
+          "pushed_at": "2026-12-06T17:57:28Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -361,7 +370,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "2f1b248ab975935bb9a52a757cc447cdca23e91b",
+      "commit": "a7b37cb6273e00e49c39a17d8e1637e9cc349fdd",
       "nodes": 218,
       "edges": 357,
       "communities": 12,
@@ -380,11 +389,5 @@
     "chad-recomp",
     "ccod-xbox-recomp"
   ],
-  "core_status": {
-    "scope": "public-core-ci",
-    "repository": "Neguchads/navi-core",
-    "commit": "bfc6194b5cf38103adfd2b254fb5feca8c4da068",
-    "run_id": 45927125648,
-    "state": "success"
-  }
+  "core_status": null
 }
