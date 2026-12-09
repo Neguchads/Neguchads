@@ -45,3 +45,7 @@ Landing pages now use a short personal introduction, four cards and direct evide
 Privacy remediation: reconstruct the integration candidate from the current main tree and carry forward legitimate development changes only. Preserve daily generated assets from main. The owner requested removal of restricted identity information. Historical object/cache and PR-reference removal may require provider support; do not claim complete erasure. No private exclusion values are committed. Normal work uses development with reviewed PRs; an exceptional lease-protected replacement is limited to the affected integration branch.
 
 Validation: English parity, four cards, compact landing, existing full catalog tests and optional private-term scan. CI and browser rendering must be checked on the exact candidate. Account metadata and pins are manual; publication requires owner review.
+
+## Final review refinements
+
+The compact landing uses intrinsic 420px card widths (subject to GitHub's max-width styling), avoids duplicating the full technical catalog, and links directly to merged verification and packaging PRs. Case studies now identify actual changes and documented limitations from PRs rather than generic claims. A local navigation regression checks landing-document links and heading fragments; live external pages and exact GitHub-rendered layout remain separate review gates. The previous compact candidate passed both CI checks. Verify this revision independently. Do not publish restricted-term values or mark personal technical competence as validated.

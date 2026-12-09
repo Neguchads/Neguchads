@@ -1,5 +1,7 @@
 """Regression checks for the professional profile identity."""
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
+import unicodedata
 import unittest
 import os
 import re
@@ -23,15 +25,33 @@ class ProfileIdentityTests(unittest.TestCase):
         self.assertIn("desenvolvedor autodidata, do Brasil", pt)
 
     def test_recruiter_first_navigation(self):
-        for filename, featured, community in (
-            ("README.md", "## Featured projects", "## Gaming community"),
-            ("README.pt-BR.md", "## Projetos em destaque", "## Comunidade de jogos"),
+        for filename, featured in (
+            ("README.md", "## Featured projects"),
+            ("README.pt-BR.md", "## Projetos em destaque"),
         ):
             body = (ROOT / filename).read_text(encoding="utf-8")
             self.assertIn(featured, body)
             self.assertEqual(len(re.findall(r'src="assets/projects/[^"]+\.svg"', body)), 4)
+            self.assertEqual(body.count('width="420"'), 4)
             self.assertLess(len(body.split()), 450)
             self.assertEqual(body.count("<details>"), body.count("</details>"))
+
+    def test_landing_local_navigation(self):
+        for filename in ("README.md", "README.en.md", "README.pt-BR.md"):
+            body = (ROOT / filename).read_text(encoding="utf-8")
+            for href in re.findall(r"\]\(([^)\s]+)\)", body):
+                parsed = urlsplit(href)
+                if parsed.scheme or parsed.netloc:
+                    continue
+                target = ROOT / unquote(parsed.path) if parsed.path else ROOT / filename
+                self.assertTrue(target.is_file(), f"Missing landing link: {href}")
+                if parsed.fragment:
+                    headings = re.findall(r"^#{1,6}\s+(.+)$", target.read_text(encoding="utf-8"), re.M)
+                    slugs = {
+                        re.sub(r"[^\w\- ]", "", unicodedata.normalize("NFC", h).casefold()).replace(" ", "-")
+                        for h in headings
+                    }
+                    self.assertIn(unquote(parsed.fragment), slugs, f"Missing heading: {href}")
 
     def test_public_biography_privacy(self):
         # Owner-approved generic biography. Never commit a list of private terms.

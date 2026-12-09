@@ -6,21 +6,23 @@ These are independent projects and public artifacts. Repository and PR ownership
 
 **Problem:** provide reusable verification workflows and inspect public release hashes without requiring a particular AI provider.
 
-**Approach:** Python CLI, documented verification profiles and an opt-in public hash lookup.
+**Approach:** Python CLI and an opt-in public SHA-256 hash lookup. PR #36 adds offline tests and sanitized JSON evidence; unknown, stale or erroneous results fail closed.
 
 **Evidence:** [README and setup](https://github.com/Neguchads/navi-core), [merged PR #36](https://github.com/Neguchads/navi-core/pull/36), [CI history](https://github.com/Neguchads/navi-core/actions).
 
-**Limits:** development preview; public hash lookup does not certify safety. Reproduce CLI behavior and explain one test and threat boundary before presenting at interview.
+**Inspect:** [Python implementation](https://github.com/Neguchads/navi-core/blob/main/navi_core/autoverify.py) · [Test cases](https://github.com/Neguchads/navi-core/blob/main/tests/test_autoverify.py) (introduced by PR #36).
+
+**Limits:** the PR reports offline tests only for this initial slice, not a real service lookup or release certification. A matching public hash is not a safety guarantee.
 
 ## Dawn of Sorrow — community release engineering
 
 **Problem:** distribute an experimental native PC port with traceable dependency notices and repeatable delivery.
 
-**Approach:** use upstream [ndsrecomp](https://github.com/RetroPortingToolKit/ndsrecomp); maintain project release workflows and dependency license notices.
+**Approach:** use upstream [ndsrecomp](https://github.com/RetroPortingToolKit/ndsrecomp); PR #96 stages dependency notices, checks the required notice set for future draft uploads and adds release-staging regression coverage.
 
 **Evidence:** [v1.4.1 release](https://github.com/Neguchads/cdos-nintendods-recomp/releases/tag/v1.4.1), [merged PR #96 — dependency notices](https://github.com/Neguchads/cdos-nintendods-recomp/pull/96), [merged PR #98 — automation](https://github.com/Neguchads/cdos-nintendods-recomp/pull/98).
 
-**Limits:** unofficial experimental project; no proprietary game data should be distributed. Performance and compatibility require representative user testing.
+**Limits:** PR #96 does not change the existing v1.4.1 archive or checksum, and records remaining corresponding-source and binary-provenance review. The port is unofficial and experimental; no proprietary game data should be distributed.
 
 ## CHAD Standard Recomp — manifest validation
 
@@ -30,7 +32,7 @@ These are independent projects and public artifacts. Repository and PR ownership
 
 **Evidence:** [standard](https://github.com/Neguchads/chad-recomp/blob/main/docs/STANDARD.md), [README and quick start](https://github.com/Neguchads/chad-recomp), [merged PR #7](https://github.com/Neguchads/chad-recomp/pull/7).
 
-**Limits:** draft standard, not an emulator or binary translator. Run the validator against a valid and invalid example before discussing implementation.
+**Limits:** draft standard, not an emulator or binary translator. PR #7 adds draft governance material and is not proof of platform-wide adoption or certification.
 
 ## Starlight BI — application prototype
 

@@ -37,3 +37,6 @@ PR #11 prepares the coordinated canonical source-key migration and cosmic public
 - [ ] Verify candidate CI, actual GitHub rendering and individual contribution narratives.
 - [ ] Owner review of account settings, historical exposure remediation and final publication.
 - [ ] Develop AutoAudit Lab as a separate synthetic-data learning project; not implemented.
+
+- [x] Refine case studies against merged PR contents and improve narrow-screen card layout.
+- [ ] Verify current revision CI and owner visual approval.
