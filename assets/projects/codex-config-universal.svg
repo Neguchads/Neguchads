@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="124" viewBox="0 0 440 124" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="title desc">
 <title id="title">Codex Universal Config</title><desc id="desc">Portable config / privacy / CI. DEVELOPER TOOLING. Static engineering role card, not a live metric.</desc>
-<style>
-.surface{fill:#0B111B;stroke:#34516A}.title{fill:#EAF4FF}.muted{fill:#A9C3D9}.rule{stroke:#304359}.accent{fill:#45D6FF}.icon{fill:none;stroke:#00B3FF}
-@media (prefers-color-scheme:light){.surface{fill:#FFFFFF;stroke:#C5D6E3}.title{fill:#152B40}.muted{fill:#47647C}.rule{stroke:#D7E2EB}.accent{fill:#007EAF}.icon{stroke:#007EAF}}
-</style>
-<rect class="surface" x="1" y="1" width="438" height="122" rx="12"/>
+<style>.surface{fill:#101a29;stroke:#35475d}.title{fill:#f0f5fc}.muted{fill:#b5c5d6}.rule{stroke:#344459}.accent{fill:#83b9ff}.icon{fill:none;stroke:#83b9ff}.accentline{fill:#83b9ff}@media (prefers-color-scheme:light){.surface{fill:#ffffff;stroke:#cbd5e1}.title{fill:#142238}.muted{fill:#42556a}.rule{stroke:#d8e1eb}.accent,.accentline{fill:#215b9a}.icon{stroke:#215b9a}}</style>
+<rect class="surface" x="1" y="1" width="438" height="158" rx="12"/>
+<rect class="accentline" x="1" y="19" width="4" height="122" rx="2"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<path class="icon" d="M18 20h14v14H18zM21 16v4m8-4v4m-8 14v4m8-4v4m-15-15h4m-4 8h4m14-8h4m-4 8h4" stroke-width="1.6" stroke-linejoin="round"/>
-<text class="title" x="42" y="33" font-size="18" font-weight="700">Codex Universal Config</text>
-<text class="muted" x="18" y="59" font-size="13.5">Portable config / privacy / CI</text>
-<path class="rule" d="M18 76H422"/>
-<circle class="accent" cx="23" cy="99" r="4.5"/><text class="muted" x="34" y="104" font-size="13">DEVELOPER TOOLING</text>
-<text class="accent" x="422" y="104" text-anchor="end" font-size="12" letter-spacing="1">NAVI</text>
+<text class="accent" x="24" y="25" font-size="10.5" font-weight="700" letter-spacing="1.2">DEVELOPER TOOLING</text>
+<path class="icon" d="M401 19h14v14m0-14-14 14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="title" x="24" y="56" font-size="19" font-weight="700">Codex Universal Config</text>
+<text class="muted" x="24" y="82" font-size="14">Portable configuration</text>
+<text class="muted" x="24" y="103" font-size="12.5">Privacy · reusable CI</text>
+<path class="rule" d="M24 120H416"/>
+<text class="muted" x="24" y="143" font-size="12">DEVELOPER TOOLING</text><text class="accent" x="416" y="143" text-anchor="end" font-size="11" font-weight="700">NAVI</text>
 </g></svg>

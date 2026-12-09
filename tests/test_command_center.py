@@ -8,11 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class CommandCenterTests(unittest.TestCase):
     def test_language_parity_and_navigation(self):
-        en = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertEqual(en, (ROOT / "README.en.md").read_text(encoding="utf-8"))
-        for file, locale in (("README.md", "en"), ("README.pt-BR.md", "pt-BR")):
+        en = (ROOT / "PORTFOLIO.md").read_text(encoding="utf-8")
+        self.assertIn("Full portfolio", en)
+        for file, locale in (("PORTFOLIO.md", "en"), ("PORTFOLIO.pt-BR.md", "pt-BR")):
             body = (ROOT / file).read_text(encoding="utf-8")
-            for item in ("NAVI-OS / Command Center", "#navi-os--command-center", "docs/ARCHITECTURE.md", "docs/ROADMAP.md", "docs/HANDOFF.md", "assets/universe.", "assets/banner.svg", "docs/NEF.md", "docs/UNIVERSAL_AGENT_INTERFACE.md"):
+            for item in ("NAVI-OS / Command Center", "#navi-os--command-center", "docs/ARCHITECTURE.md", "docs/ROADMAP.md", "docs/HANDOFF.md", "assets/universe.", "docs/NEF.md", "docs/UNIVERSAL_AGENT_INTERFACE.md"):
                 self.assertIn(item, body)
             for path in re.findall(r'(?:src|srcset)="(assets/navi-command\.[^"]+)"', body):
                 self.assertTrue((ROOT / path).is_file(), path)
@@ -23,7 +23,7 @@ class CommandCenterTests(unittest.TestCase):
         expected = list(load())
         game_cards = ["cdos-nintendods-recomp", "ccod-xbox-recomp", "csotn-saturn-recomp"]
         engineering = [slug for slug in expected if slug not in game_cards]
-        for name, heading, community_heading in (("README.md", "## Featured projects", "## Gaming community"), ("README.pt-BR.md", "## Projetos em destaque", "## Comunidade de jogos")):
+        for name, heading, community_heading in (("PORTFOLIO.md", "## Featured projects", "## Gaming community"), ("PORTFOLIO.pt-BR.md", "## Projetos em destaque", "## Comunidade de jogos")):
             body = (ROOT / name).read_text(encoding="utf-8")
             showcase = body.split(heading, 1)[1].split("<details>", 1)[0]
             self.assertEqual(re.findall(r'assets/projects/([a-z0-9-]+)\.svg', showcase), engineering)
@@ -55,7 +55,7 @@ class CommandCenterTests(unittest.TestCase):
         ns = "{http://www.w3.org/2000/svg}"
         terms = ("JSON Schema", "RecompLauncher SDK", "A2UI", "JSON Render", "AG-UI",
                  "React Flow", "ECharts", "Monaco Editor", "Feature Assurance")
-        for locale, readme in (("en", "README.md"), ("pt-BR", "README.pt-BR.md")):
+        for locale, readme in (("en", "PORTFOLIO.md"), ("pt-BR", "PORTFOLIO.pt-BR.md")):
             body = (ROOT / readme).read_text(encoding="utf-8")
             self.assertIn("docs/TECHNOLOGY_REGISTRY.md", body)
             for theme in ("", ".light"):

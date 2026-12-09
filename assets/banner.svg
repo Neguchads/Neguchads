@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Neguchads — Explore. Build. Verify.</title>
+  <title id="title">Neguchads — Explore. Build. Verify. Evolve.</title>
   <desc id="desc">A metallic angular N with a cyan triangular accent, beside the Neguchads wordmark on a dark navy corporate banner.</desc>
   <defs>
     <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -45,11 +45,12 @@
     </g>
     <path d="M313 74V246" stroke="#37475A" stroke-width="1.5"/>
     <g font-family="Arial, Helvetica, sans-serif">
-      <text x="352" y="81" font-size="16" font-weight="600" letter-spacing="3.5" fill="#79D7FF">INDEPENDENT DEVELOPMENT</text>
-      <text x="346" y="160" font-size="76" font-weight="800" letter-spacing=".5" fill="#F5F7FA">NEGUCHADS</text>
-      <rect x="352" y="179" width="68" height="3" rx="1.5" fill="#00B3FF"/>
-      <text x="352" y="220" font-size="23" fill="#C1CFDE">Game Engineering · AI · Software &amp; Automation</text>
-      <text x="352" y="259" font-size="14" letter-spacing="2.6" fill="#A1B2C4">EXPLORE  /  BUILD  /  VERIFY</text>
+      <text x="352" y="65" font-size="15" font-weight="600" letter-spacing="3.5" fill="#79D7FF">INDEPENDENT ENGINEERING</text>
+      <text x="346" y="132" font-size="64" font-weight="800" letter-spacing=".5" fill="#F5F7FA">NEGUCHADS</text>
+      <rect x="352" y="151" width="68" height="3" rx="1.5" fill="#00B3FF"/>
+      <text x="352" y="190" font-size="29" font-weight="600" fill="#F5F7FA">Gustavo Oliveira</text>
+      <text x="352" y="226" font-size="21" fill="#C1CFDE">Industrial Technology · Software · AI · Automation</text>
+      <text x="352" y="265" font-size="14" letter-spacing="2.6" fill="#A1B2C4">EXPLORE  /  BUILD  /  VERIFY  /  EVOLVE</text>
     </g>
   </g>
   <rect x="1" y="1" width="1198" height="318" rx="16" fill="none" stroke="#344557" stroke-width="2"/>

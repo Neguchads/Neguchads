@@ -37,3 +37,11 @@ Profile pilot CI at 958679b: both native and NAVI gates failed on the same pre-e
 ## Technology profile update
 
 Prior head edfa47cbd633b44e7d3b4d466d3742729500d4f9 passed both observed checks. Extended four theme/locale stack SVGs, bilingual README sections and TECHNOLOGY_REGISTRY.md; preserved prior stack, project cards, catalog, publisher and pins. Candidate frameworks are clearly labeled, not installed. Added static artwork and navigation regressions. Latest CI and visual review required; rollback by reverting the technology update. No deployment or settings changes.
+
+## Compact public portfolio — 2026-12-09
+
+Landing pages now use a short personal introduction, four cards and direct evidence links. Full project catalogs, artwork, technical stack, community and dashboards remain in PORTFOLIO.md and PORTFOLIO.pt-BR.md. Case studies link public artifacts and state limitations; individual contribution details and local reproduction are not asserted.
+
+Privacy remediation: reconstruct the integration candidate from the current main tree and carry forward legitimate development changes only. Preserve daily generated assets from main. The owner requested removal of restricted identity information. Historical object/cache and PR-reference removal may require provider support; do not claim complete erasure. No private exclusion values are committed. Normal work uses development with reviewed PRs; an exceptional lease-protected replacement is limited to the affected integration branch.
+
+Validation: English parity, four cards, compact landing, existing full catalog tests and optional private-term scan. CI and browser rendering must be checked on the exact candidate. Account metadata and pins are manual; publication requires owner review.
