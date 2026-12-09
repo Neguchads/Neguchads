@@ -27,3 +27,16 @@ PR #11 prepares the coordinated canonical source-key migration and cosmic public
 
 - [x] Extend bilingual stack artwork and text with existing foundations, candidate engineering standards, launcher integration and Generative UI research.
 - [ ] Review native CI and rendered SVGs before promotion; review actual upstream adoption before changing candidate labels.
+
+## Compact professional portfolio
+
+- [x] Stage generic public biography, four selected cards, English and Portuguese landing pages.
+- [x] Preserve full portfolio and existing generated dashboard contract in secondary documents.
+- [x] Link public case studies with evidence and explicit limitations.
+- [x] Add layout and optional private-term regression checks.
+- [ ] Verify candidate CI, actual GitHub rendering and individual contribution narratives.
+- [ ] Owner review of account settings, historical exposure remediation and final publication.
+- [ ] Develop AutoAudit Lab as a separate synthetic-data learning project; not implemented.
+
+- [x] Refine case studies against merged PR contents and improve narrow-screen card layout.
+- [ ] Verify current revision CI and owner visual approval.

@@ -49,7 +49,7 @@ class ProfileTests(unittest.TestCase):
 
     def test_readme_local_assets(self):
         import re
-        for name in ("README.md", "README.en.md", "README.pt-BR.md"):
+        for name in ("README.md", "README.en.md", "README.pt-BR.md", "PORTFOLIO.md", "PORTFOLIO.pt-BR.md"):
             s = (ROOT / name).read_text(encoding="utf-8")
             for asset in re.findall(r'(?:src|srcset)="(assets/[^"]+)"', s):
                 self.assertTrue((ROOT / asset).is_file(), asset)
