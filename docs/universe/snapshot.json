@@ -2,19 +2,19 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "135f18fbe61f821c184f87e2d7d28ad1fdf6b1a1"
+    "Neguchads": "e2a094523b6ad25e5ec9589dd984eb308671f0c3"
   },
   "totals": {
     "public_repositories": 215,
     "active_originals": 12,
-    "stars": 83,
+    "stars": 84,
     "forks": 6,
-    "open_items": 87,
+    "open_items": 89,
     "followers": 10
   },
   "languages": {
@@ -121,6 +121,15 @@
       "forks": 6,
       "open_items": 87,
       "followers": 10
+    },
+    {
+      "date": "2026-12-10",
+      "public_repositories": 215,
+      "active_originals": 12,
+      "stars": 84,
+      "forks": 6,
+      "open_items": 89,
+      "followers": 10
     }
   ],
   "sectors": [
@@ -148,9 +157,9 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 49,
+          "stars": 50,
           "forks": 3,
-          "open_items": 18,
+          "open_items": 19,
           "language": "Python",
           "pushed_at": "2026-12-08T02:06:30Z",
           "fork": false,
@@ -161,9 +170,9 @@
           "slug": "ccod-xbox-recomp",
           "stars": 27,
           "forks": 2,
-          "open_items": 5,
+          "open_items": 6,
           "language": "C++",
-          "pushed_at": "2026-12-08T02:06:22Z",
+          "pushed_at": "2026-12-09T14:56:07Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -268,7 +277,7 @@
           "forks": 0,
           "open_items": 1,
           "language": null,
-          "pushed_at": "2026-12-02T18:31:58Z",
+          "pushed_at": "2026-12-09T20:22:14Z",
           "fork": false,
           "archived": false,
           "title": "Spec-to-Proof"
@@ -299,9 +308,9 @@
           "slug": "Neguchads",
           "stars": 0,
           "forks": 0,
-          "open_items": 3,
+          "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-08T12:15:38Z",
+          "pushed_at": "2026-12-09T18:28:12Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -379,12 +388,12 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "135f18fbe61f821c184f87e2d7d28ad1fdf6b1a1",
-      "nodes": 218,
-      "edges": 357,
-      "communities": 12,
+      "commit": "e2a094523b6ad25e5ec9589dd984eb308671f0c3",
+      "nodes": 228,
+      "edges": 372,
+      "communities": 13,
       "confidence": {
-        "EXTRACTED": 351,
+        "EXTRACTED": 366,
         "INFERRED": 6,
         "OTHER": 0
       }
