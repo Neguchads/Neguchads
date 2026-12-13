@@ -2,15 +2,15 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "20931e282dd029353a50e9dafba78e6b69fdef66"
+    "Neguchads": "dba8cd5fc67406b484c1cc04629b4f85f474b68d"
   },
   "totals": {
-    "public_repositories": 216,
+    "public_repositories": 217,
     "active_originals": 12,
     "stars": 86,
     "forks": 6,
@@ -143,6 +143,15 @@
     {
       "date": "2026-12-12",
       "public_repositories": 216,
+      "active_originals": 12,
+      "stars": 86,
+      "forks": 6,
+      "open_items": 89,
+      "followers": 9
+    },
+    {
+      "date": "2026-12-13",
+      "public_repositories": 217,
       "active_originals": 12,
       "stars": 86,
       "forks": 6,
@@ -328,7 +337,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-11T02:43:02Z",
+          "pushed_at": "2026-12-12T02:34:20Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -406,7 +415,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "20931e282dd029353a50e9dafba78e6b69fdef66",
+      "commit": "dba8cd5fc67406b484c1cc04629b4f85f474b68d",
       "nodes": 228,
       "edges": 372,
       "communities": 13,
@@ -425,5 +434,11 @@
     "chad-recomp",
     "ccod-xbox-recomp"
   ],
-  "core_status": null
+  "core_status": {
+    "scope": "public-core-ci",
+    "repository": "Neguchads/navi-core",
+    "commit": "bfc6194b5cf38103adfd2b254fb5feca8c4da068",
+    "run_id": 45927125648,
+    "state": "success"
+  }
 }
