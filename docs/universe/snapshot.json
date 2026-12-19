@@ -2,25 +2,26 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "9698154c423397fbbdeeeb89b5d5eb33750db56b"
+    "Neguchads": "f0758539f31d6155312d03900f24c3dd341622a8"
   },
   "totals": {
-    "public_repositories": 219,
-    "active_originals": 12,
-    "stars": 86,
+    "public_repositories": 220,
+    "active_originals": 13,
+    "stars": 92,
     "forks": 6,
-    "open_items": 91,
+    "open_items": 92,
     "followers": 9
   },
   "languages": {
     "Python": 6,
     "TypeScript": 3,
-    "C++": 2
+    "C++": 2,
+    "PowerShell": 1
   },
   "history": [
     {
@@ -202,6 +203,15 @@
       "forks": 6,
       "open_items": 91,
       "followers": 9
+    },
+    {
+      "date": "2026-12-19",
+      "public_repositories": 220,
+      "active_originals": 13,
+      "stars": 92,
+      "forks": 6,
+      "open_items": 92,
+      "followers": 9
     }
   ],
   "sectors": [
@@ -229,18 +239,18 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 50,
+          "stars": 52,
           "forks": 3,
           "open_items": 19,
           "language": "Python",
-          "pushed_at": "2026-12-08T02:06:30Z",
+          "pushed_at": "2026-12-19T04:43:56Z",
           "fork": false,
           "archived": false,
           "title": "Dawn of Sorrow"
         },
         {
           "slug": "ccod-xbox-recomp",
-          "stars": 27,
+          "stars": 28,
           "forks": 2,
           "open_items": 6,
           "language": "C++",
@@ -251,7 +261,7 @@
         },
         {
           "slug": "csotn-saturn-recomp",
-          "stars": 9,
+          "stars": 10,
           "forks": 1,
           "open_items": 6,
           "language": "C++",
@@ -382,7 +392,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-17T15:52:00Z",
+          "pushed_at": "2026-12-18T15:49:15Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -460,7 +470,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "9698154c423397fbbdeeeb89b5d5eb33750db56b",
+      "commit": "f0758539f31d6155312d03900f24c3dd341622a8",
       "nodes": 228,
       "edges": 372,
       "communities": 13,
@@ -479,11 +489,5 @@
     "chad-recomp",
     "ccod-xbox-recomp"
   ],
-  "core_status": {
-    "scope": "public-core-ci",
-    "repository": "Neguchads/navi-core",
-    "commit": "bfc6194b5cf38103adfd2b254fb5feca8c4da068",
-    "run_id": 45927125648,
-    "state": "success"
-  }
+  "core_status": null
 }
