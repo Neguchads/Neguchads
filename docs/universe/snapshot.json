@@ -2,19 +2,19 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "bb635c9b8dd96d3920083a18b2040770698f197e"
+    "Neguchads": "fd98363404733947a116a9910ec568d03a1cb402"
   },
   "totals": {
     "public_repositories": 220,
     "active_originals": 13,
-    "stars": 92,
+    "stars": 94,
     "forks": 6,
-    "open_items": 91,
+    "open_items": 89,
     "followers": 9
   },
   "languages": {
@@ -221,6 +221,15 @@
       "forks": 6,
       "open_items": 91,
       "followers": 9
+    },
+    {
+      "date": "2026-12-21",
+      "public_repositories": 220,
+      "active_originals": 13,
+      "stars": 94,
+      "forks": 6,
+      "open_items": 89,
+      "followers": 9
     }
   ],
   "sectors": [
@@ -248,11 +257,11 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 52,
+          "stars": 53,
           "forks": 3,
           "open_items": 19,
           "language": "Python",
-          "pushed_at": "2026-12-19T04:43:56Z",
+          "pushed_at": "2026-12-21T12:17:00Z",
           "fork": false,
           "archived": false,
           "title": "Dawn of Sorrow"
@@ -261,9 +270,9 @@
           "slug": "ccod-xbox-recomp",
           "stars": 28,
           "forks": 2,
-          "open_items": 6,
+          "open_items": 4,
           "language": "C++",
-          "pushed_at": "2026-12-09T14:56:07Z",
+          "pushed_at": "2026-12-21T11:36:02Z",
           "fork": false,
           "archived": false,
           "title": "Curse of Darkness"
@@ -333,7 +342,7 @@
           "forks": 0,
           "open_items": 10,
           "language": "TypeScript",
-          "pushed_at": "2026-12-07T09:04:46Z",
+          "pushed_at": "2026-12-21T09:05:48Z",
           "fork": false,
           "archived": false,
           "title": "Starlight BI"
@@ -401,7 +410,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-19T15:02:01Z",
+          "pushed_at": "2026-12-20T15:17:17Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -479,7 +488,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "bb635c9b8dd96d3920083a18b2040770698f197e",
+      "commit": "fd98363404733947a116a9910ec568d03a1cb402",
       "nodes": 228,
       "edges": 372,
       "communities": 13,
