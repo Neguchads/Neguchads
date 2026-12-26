@@ -2,12 +2,12 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "2c2472ba13e94e49e2e23d8d033368f340925475"
+    "Neguchads": "8cf7e0e4c25e220f30f504bcc6dab8ca2ca52c0a"
   },
   "totals": {
     "public_repositories": 220,
@@ -266,6 +266,15 @@
       "forks": 6,
       "open_items": 91,
       "followers": 7
+    },
+    {
+      "date": "2026-12-26",
+      "public_repositories": 220,
+      "active_originals": 13,
+      "stars": 95,
+      "forks": 6,
+      "open_items": 91,
+      "followers": 7
     }
   ],
   "sectors": [
@@ -293,7 +302,7 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 53,
+          "stars": 52,
           "forks": 3,
           "open_items": 20,
           "language": "Python",
@@ -304,7 +313,7 @@
         },
         {
           "slug": "ccod-xbox-recomp",
-          "stars": 27,
+          "stars": 28,
           "forks": 2,
           "open_items": 4,
           "language": "C++",
@@ -446,7 +455,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-24T16:35:10Z",
+          "pushed_at": "2026-12-25T16:38:56Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -524,7 +533,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "2c2472ba13e94e49e2e23d8d033368f340925475",
+      "commit": "8cf7e0e4c25e220f30f504bcc6dab8ca2ca52c0a",
       "nodes": 228,
       "edges": 372,
       "communities": 13,
@@ -543,11 +552,5 @@
     "chad-recomp",
     "ccod-xbox-recomp"
   ],
-  "core_status": {
-    "scope": "public-core-ci",
-    "repository": "Neguchads/navi-core",
-    "commit": "bfc6194b5cf38103adfd2b254fb5feca8c4da068",
-    "run_id": 45927125648,
-    "state": "success"
-  }
+  "core_status": null
 }
