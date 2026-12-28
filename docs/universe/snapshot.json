@@ -2,17 +2,17 @@
   "schema_version": 1,
   "scope": "public-only",
   "owner": "Neguchads",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sources": {
     "navi-graphify": "f2c1848bc05d678cc29c5bc097ee96c26ee72e3f",
     "navi-githomepage": "8ec22680ecab807f8fdd7e2fe292772d89482b06",
     "navi-abyss": "86233e72d7603ae7526be9f1c9cab4e462c1dfcf",
-    "Neguchads": "23553eefd4bab62f2baa676265c129c0be10f394"
+    "Neguchads": "c14672aee6650edd3fefa60c7931543e5d073d99"
   },
   "totals": {
     "public_repositories": 220,
     "active_originals": 13,
-    "stars": 95,
+    "stars": 96,
     "forks": 6,
     "open_items": 91,
     "followers": 7
@@ -284,6 +284,15 @@
       "forks": 6,
       "open_items": 91,
       "followers": 7
+    },
+    {
+      "date": "2026-12-28",
+      "public_repositories": 220,
+      "active_originals": 13,
+      "stars": 96,
+      "forks": 6,
+      "open_items": 91,
+      "followers": 7
     }
   ],
   "sectors": [
@@ -311,7 +320,7 @@
         },
         {
           "slug": "cdos-nintendods-recomp",
-          "stars": 52,
+          "stars": 53,
           "forks": 3,
           "open_items": 20,
           "language": "Python",
@@ -464,7 +473,7 @@
           "forks": 0,
           "open_items": 2,
           "language": "Python",
-          "pushed_at": "2026-12-26T15:44:28Z",
+          "pushed_at": "2026-12-27T16:18:24Z",
           "fork": false,
           "archived": false,
           "title": "Neguchads Profile"
@@ -542,7 +551,7 @@
       "schema_version": 1,
       "scope": "public-code-only",
       "repository": "Neguchads",
-      "commit": "23553eefd4bab62f2baa676265c129c0be10f394",
+      "commit": "c14672aee6650edd3fefa60c7931543e5d073d99",
       "nodes": 228,
       "edges": 372,
       "communities": 13,
@@ -561,5 +570,11 @@
     "chad-recomp",
     "ccod-xbox-recomp"
   ],
-  "core_status": null
+  "core_status": {
+    "scope": "public-core-ci",
+    "repository": "Neguchads/navi-core",
+    "commit": "bfc6194b5cf38103adfd2b254fb5feca8c4da068",
+    "run_id": 45927125648,
+    "state": "success"
+  }
 }
