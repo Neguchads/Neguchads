@@ -17,28 +17,22 @@ Sou profissional de manutenção industrial e desenvolvedor independente autodid
 
 ## Projetos em destaque
 
-**Ferramentas e frameworks de engenharia** — infraestrutura de desenvolvimento, verificação e conhecimento.
+**Portfólio principal — recompilação de jogos, aplicações desktop/extensão e engenharia backend.**
 
 <p align="center">
-<a href="https://github.com/Neguchads/navi-core"><img src="assets/projects/navi-core.svg" width="48%" alt="NAVI Engineering Core" /></a>
-<a href="https://github.com/Neguchads/spec-to-proof"><img src="assets/projects/spec-to-proof.svg" width="48%" alt="Spec-to-Proof" /></a>
-<a href="https://github.com/Neguchads/codex-config-universal"><img src="assets/projects/codex-config-universal.svg" width="48%" alt="Codex Universal Config" /></a>
-<a href="https://github.com/Neguchads/navi-graphify"><img src="assets/projects/navi-graphify.svg" width="48%" alt="NAVI Graphify (integrated fork)" /></a>
-<a href="https://github.com/Neguchads/chad-recomp"><img src="assets/projects/chad-recomp.svg" width="48%" alt="Chad Standard Recomp — engineering framework" /></a>
+<a href="https://github.com/Neguchads/cdos-nintendods-recomp"><img src="assets/projects/cdos-nintendods-recomp.svg" width="48%" alt="Dawn of Sorrow Recompiled" /></a>
+<a href="https://github.com/Neguchads/ccod-xbox-recomp"><img src="assets/projects/ccod-xbox-recomp.svg" width="48%" alt="Curse of Darkness Recomp" /></a>
+<a href="https://github.com/Neguchads/csotn-saturn-recomp"><img src="assets/projects/csotn-saturn-recomp.svg" width="48%" alt="Symphony of the Night Recomp" /></a>
 </p>
-
-**Recompilações de jogos:** veja os três cards e links de acesso na [comunidade de jogos](#comunidade-de-jogos).
-
-<sub>Chad Standard Recomp é um framework, não um jogo. NAVI Graphify é um fork integrado.</sub>
 
 ### Evidências para avaliação técnica
 
 | Projeto | O que explorar |
 | :--- | :--- |
-| [NAVI Core](https://github.com/Neguchads/navi-core) | Contratos de engenharia e [execuções de CI](https://github.com/Neguchads/navi-core/actions). |
-| [Spec-to-Proof](https://github.com/Neguchads/spec-to-proof) | Requisitos, critérios de aceitação e verificação documentada. |
-| [CHAD Standard Recomp](https://github.com/Neguchads/chad-recomp) | [Especificação](https://github.com/Neguchads/chad-recomp/blob/main/docs/STANDARD.md), padrões e validação. |
-| [Dawn of Sorrow](https://github.com/Neguchads/cdos-nintendods-recomp) | [Releases](https://github.com/Neguchads/cdos-nintendods-recomp/releases), documentação e histórico de colaboração. |
+| [Dawn of Sorrow Recompiled](https://github.com/Neguchads/cdos-nintendods-recomp) | [Releases](https://github.com/Neguchads/cdos-nintendods-recomp/releases), shaders D3D12/Vulkan, ImGui e integração com RecompLauncher. |
+| [Favorite Manager](https://github.com/Neguchads/favorite-manager) | Extensão MV3 (React, TypeScript, Tailwind) com organização semântica local e suporte ao Ollama. |
+| [Hono API Template](https://github.com/Neguchads/hono-api-template) | Base mínima Node 24 + TypeScript + Hono com Zod, catálogo de erros, logs sanitizados e 67 testes. |
+| [PoseClone / ComfyUI](https://github.com/Neguchads/poseclone-comfyui) | Workflows ComfyUI sanitizados e ferramentas Python com 43 testes pytest. |
 
 Os links permitem examinar artefatos reais; não implicam autoria individual de todo o código ou certificação de qualidade.
 
@@ -49,24 +43,18 @@ Os links permitem examinar artefatos reais; não implicam autoria individual de 
 
 | Projeto | Descrição |
 | :--- | :--- |
-| **[Chad Standard Recomp](https://github.com/Neguchads/chad-recomp)** | Padrão universal de engenharia para ports, recompiladores e jogos. Especificação em desenvolvimento, schema e validador de manifestos. |
 | **[Dawn of Sorrow Recompiled](https://github.com/Neguchads/cdos-nintendods-recomp)** | Nintendo DS · Recompilação AOT, Direct3D 12, Vulkan e integração com RecompLauncher. [Releases](https://github.com/Neguchads/cdos-nintendods-recomp/releases) |
 | **[Curse of Darkness Recomp](https://github.com/Neguchads/ccod-xbox-recomp)** | Xbox · Port experimental para Windows por recompilação estática. |
 | **[Symphony of the Night Recomp](https://github.com/Neguchads/csotn-saturn-recomp)** | Sega Saturn · Motor, runtime nativo, ferramentas de recompilação e testes. |
+| **[Portrait of Ruin Recomp](https://github.com/Neguchads/cpor-nds-recomp)** | Nintendo DS · Port experimental para Windows por recompilação estática. |
 
 ### Aplicações e inteligência artificial
 
 | Projeto | Descrição |
 | :--- | :--- |
-| **[Starlight BI](https://github.com/Neguchads/starlight-bi)** | Dashboards interativos e edição visual de dados. |
-| **[ScriptForge](https://github.com/Neguchads/ScriptForge)** | Estúdio web de criação de conteúdo e música assistida por IA. |
 | **[Favorite Manager](https://github.com/Neguchads/favorite-manager)** | Gerenciador de favoritos para navegadores Chromium com organização por IA local. |
-| **[PoseClone / ComfyUI](https://github.com/Neguchads/comfyui)** | Workflows e ferramentas Python para referências visuais e consistência de personagens. |
-
-### Ferramentas para desenvolvedores
-
-**[Spec-to-Proof](https://github.com/Neguchads/spec-to-proof)** — Requisitos, critérios de aceitação e verificação com evidências.  
-**[Codex Universal Config](https://github.com/Neguchads/codex-config-universal)** — Configurações portáveis, privacidade e infraestrutura reutilizável de CI.
+| **[Hono API Template](https://github.com/Neguchads/hono-api-template)** | Base mínima de API em Node 24 + TypeScript + Hono. |
+| **[PoseClone / ComfyUI](https://github.com/Neguchads/poseclone-comfyui)** | Workflows e ferramentas Python para referências visuais e consistência de personagens. |
 
 </details>
 

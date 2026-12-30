@@ -12,19 +12,13 @@ Nos meus projetos pessoais, exploro desenvolvimento de software, automação ass
 
 ## Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/Neguchads/navi-core"><img src="assets/projects/navi-core.svg" width="420" alt="NAVI Core — Python CLI and verification" /></a>
-  <a href="https://github.com/Neguchads/cdos-nintendods-recomp"><img src="assets/projects/cdos-nintendods-recomp.svg" width="420" alt="Dawn of Sorrow — native game recompilation" /></a>
-  <a href="https://github.com/Neguchads/chad-recomp"><img src="assets/projects/chad-recomp.svg" width="420" alt="CHAD Standard Recomp — specification and validation" /></a>
-  <a href="https://github.com/Neguchads/starlight-bi"><img src="assets/projects/starlight-bi.svg" width="420" alt="Starlight BI — interactive dashboards" /></a>
-</p>
+- **[Dawn of Sorrow Recompiled](https://github.com/Neguchads/cdos-nintendods-recomp)** — port experimental de Nintendo DS por recompilação estática AOT (Direct3D 12, Vulkan, ImGui, RecompLauncher). [Versão v1.4.1](https://github.com/Neguchads/cdos-nintendods-recomp/releases/tag/v1.4.1)
+- **[Curse of Darkness Recomp](https://github.com/Neguchads/ccod-xbox-recomp)** · **[Symphony of the Night Recomp](https://github.com/Neguchads/csotn-saturn-recomp)** · **[Portrait of Ruin Recomp](https://github.com/Neguchads/cpor-nds-recomp)** — ports nativos para Windows por recompilação estática.
+- **[Favorite Manager](https://github.com/Neguchads/favorite-manager)** — extensão Manifest V3 para Edge/Chromium (React, TypeScript, Tailwind) com categorização semântica local e suporte opcional ao Ollama.
+- **[Hono API Template](https://github.com/Neguchads/hono-api-template)** — template mínimo em Node 24 + TypeScript + Hono com validação Zod, catálogo de erros, logs JSON sanitizados e testes de arquitetura.
+- **[PoseClone / ComfyUI](https://github.com/Neguchads/poseclone-comfyui)** — workflows ComfyUI sanitizados e ferramentas Python locais para consistência de pose.
 
-- **[NAVI Core](https://github.com/Neguchads/navi-core)** — ferramentas Python para verificação de projetos. [PR de verificação de hashes](https://github.com/Neguchads/navi-core/pull/36).
-- **[Dawn of Sorrow Recompiled](https://github.com/Neguchads/cdos-nintendods-recomp)** — port experimental da comunidade desenvolvido com o recompilador de terceiros ndsrecomp. [Versão v1.4.1](https://github.com/Neguchads/cdos-nintendods-recomp/releases/tag/v1.4.1) · [PR de empacotamento](https://github.com/Neguchads/cdos-nintendods-recomp/pull/96).
-- **[CHAD Standard Recomp](https://github.com/Neguchads/chad-recomp)** — padrão preliminar de engenharia de jogos e validador de manifestos. [Especificação](https://github.com/Neguchads/chad-recomp/blob/main/docs/STANDARD.md).
-- **[Starlight BI](https://github.com/Neguchads/starlight-bi)** — projeto de dashboards assistido por IA que explora React, TypeScript e visualização de dados. [Código e instalação](https://github.com/Neguchads/starlight-bi).
-
-[Estudos de caso técnicos (EN)](docs/CASE_STUDIES.md) · [Outros projetos](PORTFOLIO.pt-BR.md#projetos-em-destaque)
+[Portfólio completo](PORTFOLIO.pt-BR.md) · [Estudos de caso técnicos (EN)](docs/CASE_STUDIES.md)
 
 ## O que estou estudando
 
